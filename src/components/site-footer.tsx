@@ -13,7 +13,9 @@ export function SiteFooter() {
             <div style={{ display: "flex", alignItems: "center", marginBottom: 14 }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/logo.png"
+                src="/logo-nav.webp"
+                width={201}
+                height={120}
                 alt="PitstopIQ"
                 style={{ height: 48, width: "auto", display: "block" }}
               />

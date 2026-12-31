@@ -33,17 +33,21 @@ const notoTamil = Noto_Sans_Tamil({
 });
 
 const siteUrl = "https://pitstopiq.com";
-const title = "PitstopIQ - Vehicle Service Center Management SaaS for Sri Lanka";
+// Title leads with the phrases Sri Lankan garages search for; brand goes last.
+const title = "Garage & Vehicle Service Center Software Sri Lanka | PitstopIQ";
 const description =
-  "PitstopIQ replaces paper service cards with a digital platform that tracks every vehicle, sends automatic SMS reminders, and gives you full visibility of your business.";
+  "Garage management software for Sri Lankan service centers: digital job cards, vehicle service history and automatic SMS service reminders. From LKR 4,999/month.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
+  applicationName: "PitstopIQ",
   keywords: [
+    "garage management software Sri Lanka",
     "vehicle service center software",
     "service center management Sri Lanka",
+    "service station software Sri Lanka",
     "automatic SMS reminders",
     "garage management SaaS",
     "PitstopIQ",
@@ -78,7 +82,8 @@ export const metadata: Metadata = {
     images: ["/og-image.jpg"],
   },
   manifest: "/site.webmanifest",
-  alternates: { canonical: siteUrl },
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true, googleBot: { "max-image-preview": "large", "max-snippet": -1 } },
 };
 
 export const viewport: Viewport = {
@@ -92,27 +97,36 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // Site-wide Organization + WebSite graph. Product (SoftwareApplication) and
+  // FAQPage markup live on the home page, where that content is shown.
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "PitstopIQ",
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    description,
-    url: siteUrl,
-    image: `${siteUrl}/og-image.jpg`,
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "LKR",
-      availability: "https://schema.org/InStock",
-    },
-    provider: {
-      "@type": "Organization",
-      name: "PitstopIQ",
-      url: siteUrl,
-      email: "info@lumoraventures.com",
-      telephone: "+94711100800",
-    },
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${siteUrl}/#organization`,
+        name: "PitstopIQ",
+        url: siteUrl,
+        logo: {
+          "@type": "ImageObject",
+          url: `${siteUrl}/logo.png`,
+          width: 600,
+          height: 359,
+        },
+        email: "info@lumoraventures.com",
+        telephone: "+94711100800",
+        areaServed: { "@type": "Country", name: "Sri Lanka" },
+        parentOrganization: { "@type": "Organization", name: "Lumora Ventures PVT Ltd" },
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        url: siteUrl,
+        name: "PitstopIQ",
+        inLanguage: "en-LK",
+        publisher: { "@id": `${siteUrl}/#organization` },
+      },
+    ],
   };
 
   return (

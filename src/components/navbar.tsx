@@ -69,10 +69,12 @@ export function Navbar() {
           justifyContent: "space-between",
         }}
       >
-        <a href="#" style={{ display: "flex", alignItems: "center", lineHeight: 1 }}>
+        <a href="/" style={{ display: "flex", alignItems: "center", lineHeight: 1 }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/logo.png"
+            src="/logo-nav.webp"
+            width={201}
+            height={120}
             alt="PitstopIQ"
             style={{ height: 40, width: "auto", display: "block" }}
           />
