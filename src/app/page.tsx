@@ -1,4 +1,5 @@
 import { CtaBanner } from "@/components/cta-banner";
+import { Customers } from "@/components/customers";
 import { Faq } from "@/components/faq";
 import { Features } from "@/components/features";
 import { FloatingWhatsApp } from "@/components/floating-whatsapp";
@@ -18,6 +19,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <Customers />
         <Problem />
         <Features />
         <HowItWorks />

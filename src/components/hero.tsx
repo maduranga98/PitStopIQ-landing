@@ -26,7 +26,7 @@ function DashboardRow({
     <div
       style={{
         padding: "14px 20px",
-        borderBottom: "1px solid rgba(30,58,95,.4)",
+        borderBottom: "1px solid var(--line)",
         display: "flex",
         alignItems: "center",
         justifyContent: "space-between",
@@ -44,7 +44,7 @@ function DashboardRow({
         >
           {plate}
         </div>
-        <div style={{ fontSize: 11, color: "#64748B", marginTop: 2 }}>{name}</div>
+        <div style={{ fontSize: 11, color: "var(--subtle)", marginTop: 2 }}>{name}</div>
       </div>
       <span
         style={{
@@ -68,7 +68,7 @@ export function Hero() {
   return (
     <section
       style={{
-        background: "#070C14",
+        background: "var(--navy)",
         minHeight: "100vh",
         display: "flex",
         alignItems: "center",
@@ -85,21 +85,9 @@ export function Hero() {
           width: 800,
           height: 800,
           background:
-            "radial-gradient(ellipse at center,rgba(249,115,22,.08) 0%,transparent 65%)",
+            "radial-gradient(ellipse at center,rgb(244 111 18 / .08) 0%,transparent 65%)",
           pointerEvents: "none",
           animation: "float 6s ease-in-out infinite",
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          bottom: -100,
-          left: -100,
-          width: 500,
-          height: 500,
-          background:
-            "radial-gradient(ellipse at center,rgba(249,115,22,.04) 0%,transparent 65%)",
-          pointerEvents: "none",
         }}
       />
       <div style={{ maxWidth: 1280, margin: "0 auto", width: "100%", position: "relative", zIndex: 1 }}>
@@ -110,9 +98,9 @@ export function Hero() {
                 display: "inline-flex",
                 alignItems: "center",
                 gap: 8,
-                background: "rgba(249,115,22,.1)",
-                border: "1px solid rgba(249,115,22,.28)",
-                borderLeft: "3px solid #F97316",
+                background: "rgb(244 111 18 / .1)",
+                border: "1px solid rgb(244 111 18 / .28)",
+                borderLeft: "3px solid var(--orange)",
                 borderRadius: 4,
                 padding: "6px 14px",
                 marginBottom: 28,
@@ -125,7 +113,7 @@ export function Hero() {
                   fontWeight: 700,
                   letterSpacing: ".14em",
                   textTransform: "uppercase",
-                  color: "#F97316",
+                  color: "var(--orange)",
                 }}
               >
                 {t.heroEyebrow}
@@ -141,7 +129,7 @@ export function Hero() {
               style={{
                 marginTop: 24,
                 fontSize: 18,
-                color: "#94A3B8",
+                color: "var(--muted)",
                 lineHeight: 1.75,
                 maxWidth: 540,
               }}
@@ -173,13 +161,13 @@ export function Hero() {
                   style={{
                     width: 7,
                     height: 7,
-                    background: "#F97316",
+                    background: "var(--orange)",
                     borderRadius: "50%",
                     display: "inline-block",
                     flexShrink: 0,
                   }}
                 />
-                <span className="lb" style={{ fontSize: 14, color: "#94A3B8", fontWeight: 500 }}>
+                <span className="lb" style={{ fontSize: 14, color: "var(--muted)", fontWeight: 500 }}>
                   {t.heroStat1}
                 </span>
               </div>
@@ -188,13 +176,13 @@ export function Hero() {
                   style={{
                     width: 7,
                     height: 7,
-                    background: "#1E3A5F",
+                    background: "var(--line)",
                     borderRadius: "50%",
                     display: "inline-block",
                     flexShrink: 0,
                   }}
                 />
-                <span className="lb" style={{ fontSize: 14, color: "#64748B" }}>
+                <span className="lb" style={{ fontSize: 14, color: "var(--subtle)" }}>
                   {t.heroStat2}
                 </span>
               </div>
@@ -204,8 +192,8 @@ export function Hero() {
           <div className="dashboard-float">
             <div
               style={{
-                background: "#0F1923",
-                border: "1px solid #1E3A5F",
+                background: "var(--card)",
+                border: "1px solid var(--line)",
                 borderRadius: 18,
                 overflow: "hidden",
                 boxShadow: "0 32px 80px rgba(0,0,0,.6)",
@@ -213,9 +201,9 @@ export function Hero() {
             >
               <div
                 style={{
-                  background: "#162032",
+                  background: "var(--card-raised)",
                   padding: "16px 20px",
-                  borderBottom: "1px solid #1E3A5F",
+                  borderBottom: "1px solid var(--line)",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "space-between",
@@ -240,11 +228,11 @@ export function Hero() {
               </div>
               <DashboardRow plate="CAB-1234" name="Kamal Perera" status="In Progress" color="#F59E0B" bg="rgba(245,158,11,.14)" />
               <DashboardRow plate="WP-KG-5678" name="Nimal Silva" status="Done" color="#22C55E" bg="rgba(34,197,94,.14)" />
-              <DashboardRow plate="NB-3421" name="Sunil Fernando" status="Pending" color="#94A3B8" bg="rgba(148,163,184,.1)" />
+              <DashboardRow plate="NB-3421" name="Sunil Fernando" status="Pending" color="var(--muted)" bg="rgba(148,163,184,.1)" />
               <div
                 style={{
-                  background: "#162032",
-                  borderTop: "1px solid #1E3A5F",
+                  background: "var(--card-raised)",
+                  borderTop: "1px solid var(--line)",
                   padding: "12px 20px",
                   display: "flex",
                   alignItems: "center",
@@ -252,13 +240,13 @@ export function Hero() {
                 }}
               >
                 <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                  <MessageIcon width={14} height={14} stroke="#94A3B8" />
-                  <span style={{ fontSize: 12, color: "#94A3B8" }}>3 reminder SMS sent today</span>
+                  <MessageIcon width={14} height={14} stroke="var(--muted)" />
+                  <span style={{ fontSize: 12, color: "var(--muted)" }}>3 reminder SMS sent today</span>
                 </div>
                 <span
                   style={{
-                    background: "rgba(249,115,22,.2)",
-                    color: "#F97316",
+                    background: "rgb(244 111 18 / .2)",
+                    color: "var(--orange)",
                     fontSize: 11,
                     fontWeight: 700,
                     padding: "3px 9px",
@@ -270,13 +258,13 @@ export function Hero() {
               </div>
               <div
                 style={{
-                  background: "#070C14",
+                  background: "var(--navy-deep)",
                   padding: "9px 20px",
                   textAlign: "center",
-                  borderTop: "1px solid rgba(30,58,95,.3)",
+                  borderTop: "1px solid var(--line)",
                 }}
               >
-                <span style={{ fontSize: 10, color: "#374151", letterSpacing: ".06em" }}>
+                <span style={{ fontSize: 10, color: "var(--faint)", letterSpacing: ".06em" }}>
                   Lumora Tech · Sent via PitstopIQ
                 </span>
               </div>

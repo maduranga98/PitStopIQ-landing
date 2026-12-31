@@ -28,8 +28,8 @@ function Step({
         style={{
           width: 64,
           height: 64,
-          background: "rgba(249,115,22,.1)",
-          border: "2px solid rgba(249,115,22,.3)",
+          background: "rgb(244 111 18 / .1)",
+          border: "2px solid rgb(244 111 18 / .3)",
           borderRadius: "50%",
           display: "flex",
           alignItems: "center",
@@ -45,7 +45,7 @@ function Step({
           fontFamily: condensed,
           fontWeight: 800,
           fontSize: 12,
-          color: "#F97316",
+          color: "var(--orange)",
           letterSpacing: ".18em",
           textTransform: "uppercase",
           marginBottom: 12,
@@ -53,10 +53,10 @@ function Step({
       >
         {label}
       </div>
-      <h3 className="lh" style={{ fontFamily: condensed, fontWeight: 700, fontSize: 24, color: "#fff", marginBottom: 12 }}>
+      <h3 className="lh" style={{ fontFamily: condensed, fontWeight: 700, fontSize: 24, color: "var(--text)", marginBottom: 12 }}>
         {title}
       </h3>
-      <p className="lb" style={{ color: "#94A3B8", fontSize: 14, lineHeight: 1.75 }}>
+      <p className="lb" style={{ color: "var(--muted)", fontSize: 14, lineHeight: 1.75 }}>
         {desc}
       </p>
     </div>
@@ -66,7 +66,7 @@ function Step({
 export function HowItWorks() {
   const { t } = useLanguage();
   return (
-    <section id="how-it-works" style={{ background: "#0F1923", padding: "96px 24px" }}>
+    <section id="how-it-works" className="section section-tint">
       <div style={{ maxWidth: 1280, margin: "0 auto" }}>
         <div className="fade-in-up" style={{ textAlign: "center", marginBottom: 64 }}>
           <div className="section-label lb" style={{ justifyContent: "center" }}>
@@ -74,7 +74,7 @@ export function HowItWorks() {
           </div>
           <h2
             className="lh"
-            style={{ fontFamily: condensed, fontWeight: 800, fontSize: 44, lineHeight: 1.05, color: "#fff" }}
+            style={{ fontFamily: condensed, fontWeight: 800, fontSize: 44, lineHeight: 1.05, color: "var(--text)" }}
           >
             {t.hiwHeading}
           </h2>

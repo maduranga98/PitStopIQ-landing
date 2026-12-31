@@ -9,7 +9,7 @@ function FeatureLine({ label, included }: { label: string; included: boolean }) 
   return (
     <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
       <span className={included ? "check-yes" : "check-no"}>{included ? "✓" : "✗"}</span>
-      <span className="lb" style={{ color: included ? "#94A3B8" : "#374151", fontSize: 14 }}>
+      <span className="lb" style={{ color: included ? "var(--muted)" : "var(--faint)", fontSize: 14 }}>
         {label}
       </span>
     </div>
@@ -24,16 +24,16 @@ export function Pricing() {
   const proFeatures = [t.pp1, t.pp2, t.pp3, t.pp4, t.pp5, t.pp6, t.pp7, t.pp8, t.pp9];
 
   return (
-    <section id="pricing" style={{ background: "#0B1120", padding: "96px 24px" }}>
+    <section id="pricing" className="section">
       <div style={{ maxWidth: 1280, margin: "0 auto" }}>
         <div className="fade-in-up" style={{ textAlign: "center", marginBottom: 56 }}>
           <div className="section-label lb" style={{ justifyContent: "center" }}>
             {t.priceLabel}
           </div>
-          <h2 className="lh" style={{ fontFamily: condensed, fontWeight: 800, fontSize: 44, color: "#fff", marginBottom: 12 }}>
+          <h2 className="lh" style={{ fontFamily: condensed, fontWeight: 800, fontSize: 44, color: "var(--text)", marginBottom: 12 }}>
             {t.priceHeading}
           </h2>
-          <p className="lb" style={{ color: "#94A3B8", fontSize: 16 }}>
+          <p className="lb" style={{ color: "var(--muted)", fontSize: 16 }}>
             {t.priceSub}
           </p>
         </div>
@@ -42,7 +42,7 @@ export function Pricing() {
           {/* Basic */}
           <div
             className="fade-in-up pricing-card pricing-card-basic"
-            style={{ background: "#0F1923", border: "1px solid #1E3A5F", borderRadius: 20, padding: 40, position: "relative" }}
+            style={{ background: "var(--card)", border: "1px solid var(--line)", borderRadius: 20, padding: 40, position: "relative" }}
           >
             <div
               className="lb"
@@ -50,7 +50,7 @@ export function Pricing() {
                 fontFamily: condensed,
                 fontWeight: 700,
                 fontSize: 13,
-                color: "#94A3B8",
+                color: "var(--muted)",
                 letterSpacing: ".16em",
                 textTransform: "uppercase",
                 marginBottom: 16,
@@ -59,18 +59,18 @@ export function Pricing() {
               {t.basicLabel}
             </div>
             <div style={{ display: "flex", alignItems: "baseline", gap: 2, marginBottom: 6 }}>
-              <span style={{ fontFamily: condensed, fontWeight: 800, fontSize: 52, color: "#fff", lineHeight: 1 }}>
+              <span style={{ fontFamily: condensed, fontWeight: 800, fontSize: 52, color: "var(--text)", lineHeight: 1 }}>
                 LKR 4,999
               </span>
             </div>
-            <div className="lb" style={{ color: "#64748B", fontSize: 14, marginBottom: 28 }}>
+            <div className="lb" style={{ color: "var(--subtle)", fontSize: 14, marginBottom: 28 }}>
               {t.basicSub}
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 12, marginBottom: 36 }}>
               {basicIncluded.map((f) => (
                 <FeatureLine key={f} label={f} included />
               ))}
-              <div style={{ height: 1, background: "#1E3A5F", margin: "4px 0" }} />
+              <div style={{ height: 1, background: "var(--line)", margin: "4px 0" }} />
               {basicExcluded.map((f) => (
                 <FeatureLine key={f} label={f} included={false} />
               ))}
@@ -98,7 +98,7 @@ export function Pricing() {
                 position: "absolute",
                 top: 20,
                 right: 20,
-                background: "#F97316",
+                background: "var(--orange)",
                 color: "#fff",
                 fontSize: 10,
                 fontWeight: 700,
@@ -116,7 +116,7 @@ export function Pricing() {
                 fontFamily: condensed,
                 fontWeight: 700,
                 fontSize: 13,
-                color: "#F97316",
+                color: "var(--orange)",
                 letterSpacing: ".16em",
                 textTransform: "uppercase",
                 marginBottom: 16,
@@ -125,11 +125,11 @@ export function Pricing() {
               {t.proLabel}
             </div>
             <div style={{ display: "flex", alignItems: "baseline", gap: 2, marginBottom: 6 }}>
-              <span style={{ fontFamily: condensed, fontWeight: 800, fontSize: 52, color: "#fff", lineHeight: 1 }}>
+              <span style={{ fontFamily: condensed, fontWeight: 800, fontSize: 52, color: "var(--text)", lineHeight: 1 }}>
                 LKR 7,999
               </span>
             </div>
-            <div className="lb" style={{ color: "#64748B", fontSize: 14, marginBottom: 28 }}>
+            <div className="lb" style={{ color: "var(--subtle)", fontSize: 14, marginBottom: 28 }}>
               {t.proSub}
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 12, marginBottom: 36 }}>
@@ -149,7 +149,7 @@ export function Pricing() {
           </div>
         </div>
 
-        <p className="lb" style={{ textAlign: "center", color: "#64748B", fontSize: 13 }}>
+        <p className="lb" style={{ textAlign: "center", color: "var(--subtle)", fontSize: 13 }}>
           {t.priceNote}
         </p>
       </div>

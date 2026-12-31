@@ -30,9 +30,9 @@ function FeatureCard({
     <div
       className={`fade-in-up feature-card${delay ? ` ${delay}` : ""}`}
       style={{
-        background: "#0F1923",
-        border: "1px solid #1E3A5F",
-        borderLeft: "3px solid #F97316",
+        background: "var(--card)",
+        border: "1px solid var(--line)",
+        borderLeft: "3px solid var(--orange)",
         borderRadius: 14,
         padding: 28,
       }}
@@ -42,7 +42,7 @@ function FeatureCard({
           style={{
             width: 44,
             height: 44,
-            background: "rgba(249,115,22,.12)",
+            background: "rgb(244 111 18 / .12)",
             borderRadius: 10,
             display: "flex",
             alignItems: "center",
@@ -54,13 +54,13 @@ function FeatureCard({
         </div>
         <div style={{ flex: 1 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 8 }}>
-            <h3 className="lh" style={{ fontFamily: condensed, fontWeight: 700, fontSize: 20, color: "#fff" }}>
+            <h3 className="lh" style={{ fontFamily: condensed, fontWeight: 700, fontSize: 20, color: "var(--text)" }}>
               {title}
             </h3>
             {pro && (
               <span
                 style={{
-                  background: "#F97316",
+                  background: "var(--orange)",
                   color: "#fff",
                   fontSize: 10,
                   fontWeight: 700,
@@ -75,7 +75,7 @@ function FeatureCard({
               </span>
             )}
           </div>
-          <p className="lb" style={{ color: "#94A3B8", fontSize: 14, lineHeight: 1.75 }}>
+          <p className="lb" style={{ color: "var(--muted)", fontSize: 14, lineHeight: 1.75 }}>
             {desc}
           </p>
         </div>
@@ -87,7 +87,7 @@ function FeatureCard({
 export function Features() {
   const { t } = useLanguage();
   return (
-    <section id="features" style={{ background: "#0B1120", padding: "96px 24px" }}>
+    <section id="features" className="section section-light">
       <div style={{ maxWidth: 1280, margin: "0 auto" }}>
         <div className="fade-in-up" style={{ textAlign: "center", marginBottom: 56 }}>
           <div className="section-label lb" style={{ justifyContent: "center" }}>
@@ -95,7 +95,7 @@ export function Features() {
           </div>
           <h2
             className="lh"
-            style={{ fontFamily: condensed, fontWeight: 800, fontSize: 44, lineHeight: 1.05, color: "#fff" }}
+            style={{ fontFamily: condensed, fontWeight: 800, fontSize: 44, lineHeight: 1.05, color: "var(--text)" }}
           >
             {t.featHeading}
           </h2>
