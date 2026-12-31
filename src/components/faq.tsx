@@ -11,11 +11,11 @@ export function Faq() {
   const [open, setOpen] = useState<number | null>(null);
 
   return (
-    <section id="faq" style={{ background: "#0F1923", padding: "96px 24px" }}>
+    <section id="faq" className="section section-light">
       <div style={{ maxWidth: 720, margin: "0 auto" }}>
         <div className="fade-in-up" style={{ marginBottom: 48 }}>
           <div className="section-label lb">{t.faqLabel}</div>
-          <h2 className="lh" style={{ fontFamily: condensed, fontWeight: 800, fontSize: 44, color: "#fff" }}>
+          <h2 className="lh" style={{ fontFamily: condensed, fontWeight: 800, fontSize: 44, color: "var(--text)" }}>
             {t.faqHeading}
           </h2>
         </div>
@@ -23,7 +23,7 @@ export function Faq() {
           {faqs.map((faq, i) => {
             const isOpen = open === i;
             return (
-              <div key={faq.q} style={{ borderBottom: "1px solid #1E3A5F" }}>
+              <div key={faq.q} style={{ borderBottom: "1px solid var(--line)" }}>
                 <button
                   type="button"
                   className="faq-question lb"
@@ -38,7 +38,7 @@ export function Faq() {
                       transform: isOpen ? "rotate(180deg)" : "rotate(0deg)",
                       transition: "transform 0.3s ease",
                       flexShrink: 0,
-                      color: isOpen ? "#F97316" : "#64748B",
+                      color: isOpen ? "var(--orange)" : "var(--subtle)",
                       display: "inline-block",
                     }}
                   />
@@ -52,7 +52,7 @@ export function Faq() {
                     paddingBottom: isOpen ? 20 : 0,
                   }}
                 >
-                  <p className="lb" style={{ color: "#94A3B8", fontSize: 15, lineHeight: 1.8, paddingBottom: 4 }}>
+                  <p className="lb" style={{ color: "var(--muted)", fontSize: 15, lineHeight: 1.8, paddingBottom: 4 }}>
                     {faq.a}
                   </p>
                 </div>

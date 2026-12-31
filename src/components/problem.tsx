@@ -21,8 +21,8 @@ function ProblemCard({
     <div
       className={`fade-in-up feature-card${delay ? ` ${delay}` : ""}`}
       style={{
-        background: "#162032",
-        border: "1px solid #1E3A5F",
+        background: "var(--card-raised)",
+        border: "1px solid var(--line)",
         borderRadius: 14,
         padding: 32,
       }}
@@ -31,7 +31,7 @@ function ProblemCard({
         style={{
           width: 52,
           height: 52,
-          background: "rgba(249,115,22,.1)",
+          background: "rgb(244 111 18 / .1)",
           borderRadius: 12,
           display: "flex",
           alignItems: "center",
@@ -43,11 +43,11 @@ function ProblemCard({
       </div>
       <h3
         className="lh"
-        style={{ fontFamily: condensed, fontWeight: 700, fontSize: 22, color: "#fff", marginBottom: 10 }}
+        style={{ fontFamily: condensed, fontWeight: 700, fontSize: 22, color: "var(--text)", marginBottom: 10 }}
       >
         {title}
       </h3>
-      <p className="lb" style={{ color: "#94A3B8", fontSize: 14, lineHeight: 1.75 }}>
+      <p className="lb" style={{ color: "var(--muted)", fontSize: 14, lineHeight: 1.75 }}>
         {desc}
       </p>
     </div>
@@ -57,7 +57,7 @@ function ProblemCard({
 export function Problem() {
   const { t } = useLanguage();
   return (
-    <section style={{ background: "#0F1923", padding: "96px 24px" }}>
+    <section className="section">
       <div style={{ maxWidth: 1280, margin: "0 auto" }}>
         <div className="fade-in-up">
           <div className="section-label lb">{t.probLabel}</div>
@@ -68,7 +68,7 @@ export function Problem() {
               fontWeight: 700,
               fontSize: 44,
               lineHeight: 1.05,
-              color: "#fff",
+              color: "var(--text)",
               maxWidth: 580,
             }}
           >

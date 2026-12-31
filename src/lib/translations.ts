@@ -14,6 +14,8 @@ export interface Translation {
   heroCta2: string;
   heroStat1: string;
   heroStat2: string;
+  custLabel: string;
+  custHeading: string;
   probLabel: string;
   probHeading: string;
   probC1t: string;
@@ -115,6 +117,8 @@ export const TR: Record<Lang, Translation> = {
     heroCta2: "View Pricing",
     heroStat1: "LKR 4,999 / month to start",
     heroStat2: "No setup fee · Cancel anytime",
+    custLabel: "OUR CUSTOMERS",
+    custHeading: "Service centers running on PitstopIQ",
     probLabel: "THE PROBLEM",
     probHeading: "Running a service center on paper in 2026?",
     probC1t: "Lost Service Cards",
@@ -223,6 +227,8 @@ export const TR: Record<Lang, Translation> = {
     heroCta2: "මිල බලන්න",
     heroStat1: "LKR 4,999 / මාසයකට",
     heroStat2: "සැකසීමේ ගාස්තු නොමැත · ඕනෑ වේලාවක අවලංගු කරන්න",
+    custLabel: "අපගේ පාරිභෝගිකයින්",
+    custHeading: "PitstopIQ භාවිතා කරන සේවා මධ්‍යස්ථාන",
     probLabel: "ගැටළුව",
     probHeading: "2026 දී කඩදාසි මත සේවා මධ්‍යස්ථානයක් පවත්වාගෙන යනවාද?",
     probC1t: "නැතිවූ සේවා කාඩ්පත්",
@@ -329,6 +335,8 @@ export const TR: Record<Lang, Translation> = {
     heroCta2: "விலையை பார்",
     heroStat1: "LKR 4,999 / மாதம்",
     heroStat2: "அமைப்பு கட்டணம் இல்லை · எப்போதும் ரத்து செய்யலாம்",
+    custLabel: "எங்கள் வாடிக்கையாளர்கள்",
+    custHeading: "PitstopIQ பயன்படுத்தும் சேவை மையங்கள்",
     probLabel: "சிக்கல்",
     probHeading: "2026 இல் காகிதத்தில் சேவை மையம் நடத்துகிறீர்களா?",
     probC1t: "தொலைந்த சேவை அட்டைகள்",

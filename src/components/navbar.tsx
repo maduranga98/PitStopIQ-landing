@@ -24,8 +24,8 @@ function LangSwitcher({ className = "" }: { className?: string }) {
             onClick={() => setLang(code)}
             aria-pressed={active}
             style={{
-              background: active ? "#F97316" : "transparent",
-              color: active ? "#fff" : "#64748B",
+              background: active ? "var(--orange)" : "transparent",
+              color: active ? "#fff" : "var(--subtle)",
               border: "none",
               borderRadius: 5,
               padding: "5px 10px",
@@ -66,10 +66,10 @@ export function Navbar() {
         left: 0,
         right: 0,
         zIndex: 1000,
-        background: "rgba(11,17,32,0.92)",
+        background: "rgb(12 19 37 / 0.92)",
         backdropFilter: "blur(14px)",
         WebkitBackdropFilter: "blur(14px)",
-        borderBottom: scrolled ? "1px solid #1E3A5F" : "1px solid transparent",
+        borderBottom: scrolled ? "1px solid var(--line)" : "1px solid transparent",
         transition: "border-color 0.3s ease",
       }}
     >
@@ -144,8 +144,8 @@ export function Navbar() {
       <div
         style={{
           display: menuOpen ? "block" : "none",
-          background: "#0F1923",
-          borderTop: "1px solid #1E3A5F",
+          background: "var(--card)",
+          borderTop: "1px solid var(--line)",
         }}
       >
         <div style={{ padding: "8px 24px 20px", display: "flex", flexDirection: "column" }}>
@@ -161,11 +161,11 @@ export function Navbar() {
               onClick={closeMenu}
               className="lb"
               style={{
-                color: "#94A3B8",
+                color: "var(--muted)",
                 fontSize: 16,
                 fontWeight: 500,
                 padding: "14px 0",
-                borderBottom: "1px solid rgba(30,58,95,.4)",
+                borderBottom: "1px solid var(--line)",
               }}
             >
               {item.label}
